@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/icon.jpg">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>Countries</title>
+    <style type="text/tailwindcss"></style>
+  </head>
+
+<body class="bg-gray-900 text-white">
+
+  <!-- HEADER -->
+  <header class="py-[20px] shadow-md bg-gray-800">
+    <div class="containers flex items-center justify-between">
+      <h1 class="font-bold text-[25px]">Countries</h1>
+
+      <div class="flex items-center gap-[25px]">
+        <div class="flex items-center gap-4 mt-4">
+          <button id="header-like" class="p-3 bg-gray-700 rounded">
+            ❤️ <span id="like-count">0</span>
+          </button>
+          <button id="header-save" class="p-3 bg-gray-700 rounded">
+            🔖 <span id="save-count">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <section class="py-[40px] bg-gray-900 text-white">
+    <div class="containers">
+
+      <div class="flex items-center justify-between">
+        <input
+          class="border border-gray-600 bg-gray-800 text-white w-[200px] py-[5px] px-2"
+          type="text"
+          placeholder="Searching ..."
+        >
+
+        <select
+          class="border border-gray-600 bg-gray-800 text-white w-[200px] py-[5px]"
+        >
+          <option selected value="all">All</option>
+        </select>
+      </div>
+
+      <ul class="country-list flex justify-between flex-wrap gap-[20px] mt-10"></ul>
+
+    </div>
+  </section>
+
+  <div
+    class="modal hidden fixed inset-0 bg-black/60 flex items-center justify-center z-50"
+  >
+    <div
+      class="modal-inner bg-gray-800 text-white p-6 rounded-lg w-[750px]"
+    >
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="./js/Countries.js"></script>
+  <script src="./js/main.js"></script>
+
+</body>
+</html>
